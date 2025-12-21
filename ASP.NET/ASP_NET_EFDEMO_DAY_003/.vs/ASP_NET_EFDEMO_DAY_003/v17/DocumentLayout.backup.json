@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\asp_net_efdemo_day_003\\asp_net_efdemo_day_003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|solutionrelative:asp_net_efdemo_day_003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\asp_net_efdemo_day_003\\asp_net_efdemo_day_003\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|solutionrelative:asp_net_efdemo_day_003\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\asp_net_efdemo_day_003\\asp_net_efdemo_day_003\\controllers\\blogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|solutionrelative:asp_net_efdemo_day_003\\controllers\\blogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\asp_net_efdemo_day_003\\asp_net_efdemo_day_003\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|solutionrelative:asp_net_efdemo_day_003\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\asp_net_efdemo_day_003\\asp_net_efdemo_day_003\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|solutionrelative:asp_net_efdemo_day_003\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\asp_net_efdemo_day_003\\asp_net_efdemo_day_003\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|solutionrelative:asp_net_efdemo_day_003\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\asp_net_efdemo_day_003\\asp_net_efdemo_day_003\\views\\blogs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|solutionrelative:asp_net_efdemo_day_003\\views\\blogs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\asp_net_efdemo_day_003\\asp_net_efdemo_day_003\\views\\posts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|solutionrelative:asp_net_efdemo_day_003\\views\\posts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\asp_net_efdemo_day_003\\asp_net_efdemo_day_003\\controllers\\postscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C723F-0B9B-4360-B3AC-6153AAFD8DCD}|ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003.csproj|solutionrelative:asp_net_efdemo_day_003\\controllers\\postscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Views\\Blogs\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASP_NET_EFDEMO_DAY_003\\Views\\Blogs\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Views\\Blogs\\Index.cshtml",
+              "RelativeToolTip": "ASP_NET_EFDEMO_DAY_003\\Views\\Blogs\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T06:27:48.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Views\\Posts\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASP_NET_EFDEMO_DAY_003\\Views\\Posts\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Views\\Posts\\Index.cshtml",
+              "RelativeToolTip": "ASP_NET_EFDEMO_DAY_003\\Views\\Posts\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T06:26:55.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PostsController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Controllers\\PostsController.cs",
+              "RelativeDocumentMoniker": "ASP_NET_EFDEMO_DAY_003\\Controllers\\PostsController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Controllers\\PostsController.cs",
+              "RelativeToolTip": "ASP_NET_EFDEMO_DAY_003\\Controllers\\PostsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T06:25:38.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlogsController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Controllers\\BlogsController.cs",
+              "RelativeDocumentMoniker": "ASP_NET_EFDEMO_DAY_003\\Controllers\\BlogsController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Controllers\\BlogsController.cs",
+              "RelativeToolTip": "ASP_NET_EFDEMO_DAY_003\\Controllers\\BlogsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T06:25:20.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\appsettings.json",
+              "RelativeDocumentMoniker": "ASP_NET_EFDEMO_DAY_003\\appsettings.json",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\appsettings.json",
+              "RelativeToolTip": "ASP_NET_EFDEMO_DAY_003\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T05:06:54.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Models\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "ASP_NET_EFDEMO_DAY_003\\Models\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Models\\ApplicationDBContext.cs",
+              "RelativeToolTip": "ASP_NET_EFDEMO_DAY_003\\Models\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:49:07.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "ASP_NET_EFDEMO_DAY_003\\Models\\Post.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Models\\Post.cs",
+              "RelativeToolTip": "ASP_NET_EFDEMO_DAY_003\\Models\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:35:43.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Blog.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Models\\Blog.cs",
+              "RelativeDocumentMoniker": "ASP_NET_EFDEMO_DAY_003\\Models\\Blog.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Models\\Blog.cs",
+              "RelativeToolTip": "ASP_NET_EFDEMO_DAY_003\\Models\\Blog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:35:12.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Program.cs",
+              "RelativeDocumentMoniker": "ASP_NET_EFDEMO_DAY_003\\Program.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\ASP_NET_EFDEMO_DAY_003\\ASP_NET_EFDEMO_DAY_003\\Program.cs",
+              "RelativeToolTip": "ASP_NET_EFDEMO_DAY_003\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:26:24.384Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

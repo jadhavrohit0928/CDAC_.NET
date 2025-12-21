@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Deligate_Examples_Day_005/1.0.0": {
+        "runtime": {
+          "Deligate_Examples_Day_005.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Deligate_Examples_Day_005/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

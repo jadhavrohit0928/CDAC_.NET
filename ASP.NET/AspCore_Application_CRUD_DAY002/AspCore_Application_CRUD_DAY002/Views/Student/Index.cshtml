@@ -1,0 +1,54 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model IEnumerable<AspCore_Application_CRUD_DAY002.Models.Student>
+
+@{
+    ViewData["Title"] = "Read Students Data";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Read Students Data <button type="button">Create</button></p>
+</div>
+
+<table class="table table-bordered table-sm table-striped">
+    <thead>
+        <tr>
+            <th>RollNo</th>
+            <th>StdName</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Birthdate</th>
+            <th>Update</th>
+            <th>Delete</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model == null || !Model.Any())
+        {
+            <tr><td colspan="7" class="text-center">No Data Found</td></tr>
+        }
+        else
+        {
+            @foreach (var s in Model)
+            {
+                <tr>
+                    <td>@s.RollNo</td>
+                    <td>@s.StdName</td>
+                    <td>@s.Age</td>
+                    <td>@s.Gender</td>
+                    <td>@s.Birthdate.ToString("yyyy-mm-dd")</td>
+                    <td><a asp-action="Update" asp-route-id="@s.RollNo">Update</a></td>
+                    <td>
+                        <form asp-action="Delete" method="post" asp-route-id="@s.RollNo">
+                            <button>Delete</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>

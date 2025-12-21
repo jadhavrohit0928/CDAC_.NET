@@ -1,0 +1,14 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\bin\Debug\net8.0\25_Tasks_DOTNET_Threading.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\bin\Debug\net8.0\25_Tasks_DOTNET_Threading.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\bin\Debug\net8.0\25_Tasks_DOTNET_Threading.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\bin\Debug\net8.0\25_Tasks_DOTNET_Threading.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\bin\Debug\net8.0\25_Tasks_DOTNET_Threading.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\obj\Debug\net8.0\25_Tasks_DOTNET_Threading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\obj\Debug\net8.0\25_Tasks_DOTNET_Threading.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\obj\Debug\net8.0\25_Tasks_DOTNET_Threading.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\obj\Debug\net8.0\25_Tasks_DOTNET_Threading.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\obj\Debug\net8.0\25_Tasks_DOTNET_Threading.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\obj\Debug\net8.0\refint\25_Tasks_DOTNET_Threading.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\obj\Debug\net8.0\25_Tasks_DOTNET_Threading.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\obj\Debug\net8.0\25_Tasks_DOTNET_Threading.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading\obj\Debug\net8.0\ref\25_Tasks_DOTNET_Threading.dll

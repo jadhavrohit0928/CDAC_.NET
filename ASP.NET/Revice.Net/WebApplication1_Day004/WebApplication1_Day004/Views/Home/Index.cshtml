@@ -1,0 +1,30 @@
+﻿@model List<WebApplication1_Day004.Models.Emp>
+<a href="/Home/Create">Create the Employee Record</a>
+<hr />
+<h1>Emps Record</h1>
+<table border="1">
+    <thead>
+    <th>No</th>
+    <th>Name</th>
+    <th>Address</th>
+    <th>Edit_Id</th>
+    <th>Delete_Id</th>
+    </thead>
+
+    @foreach (var emp in Model)
+    {
+        <tr>
+            <td>@emp.no</td>
+            <td>@emp.name</td>
+            <td>@emp.address</td>
+            <td>
+                <a href="/Home/Edit/@emp.no">Edit</a>
+            </td>
+            <td>
+                <a href="/Home/Delete/@emp.no">Delete</a>
+            </td>
+        </tr>
+        
+    }
+</table>
+

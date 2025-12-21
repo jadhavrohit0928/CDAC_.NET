@@ -1,0 +1,14 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\bin\Debug\net9.0\Interface_Abstract_Day003.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\bin\Debug\net9.0\Interface_Abstract_Day003.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\bin\Debug\net9.0\Interface_Abstract_Day003.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\bin\Debug\net9.0\Interface_Abstract_Day003.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\bin\Debug\net9.0\Interface_Abstract_Day003.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\obj\Debug\net9.0\Interface_Abstract_Day003.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\obj\Debug\net9.0\Interface_Abstract_Day003.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\obj\Debug\net9.0\Interface_Abstract_Day003.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\obj\Debug\net9.0\Interface_Abstract_Day003.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\obj\Debug\net9.0\Interface_Abstract_Day003.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\obj\Debug\net9.0\refint\Interface_Abstract_Day003.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\obj\Debug\net9.0\Interface_Abstract_Day003.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\obj\Debug\net9.0\Interface_Abstract_Day003.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Interface_Abstract_Day003\obj\Debug\net9.0\ref\Interface_Abstract_Day003.dll

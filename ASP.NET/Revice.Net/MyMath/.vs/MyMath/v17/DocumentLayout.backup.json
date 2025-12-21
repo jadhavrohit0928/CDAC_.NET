@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\Revice.Net\\MyMath\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CCD463F-73D4-403F-95DD-DE4640C5F938}|MyORM\\MyORM.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\revice.net\\mymath\\myorm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CCD463F-73D4-403F-95DD-DE4640C5F938}|MyORM\\MyORM.csproj|solutionrelative:myorm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE47D1E-DEE0-4D3F-A114-033113D41DFD}|EmployeeData\\EmployeeData.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\revice.net\\mymath\\employeedata\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE47D1E-DEE0-4D3F-A114-033113D41DFD}|EmployeeData\\EmployeeData.csproj|solutionrelative:employeedata\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52FFCB46-707D-4913-8B39-A1ED220C3FC2}|MyCustomAttributes\\MyCustomAttributes.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\revice.net\\mymath\\mycustomattributes\\mycustomattirbute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52FFCB46-707D-4913-8B39-A1ED220C3FC2}|MyCustomAttributes\\MyCustomAttributes.csproj|solutionrelative:mycustomattributes\\mycustomattirbute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\Revice.Net\\MyMath\\EmployeeData\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeData\\Employee.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\Revice.Net\\MyMath\\EmployeeData\\Employee.cs",
+              "RelativeToolTip": "EmployeeData\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:04:33.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\Revice.Net\\MyMath\\MyORM\\Program.cs",
+              "RelativeDocumentMoniker": "MyORM\\Program.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\Revice.Net\\MyMath\\MyORM\\Program.cs",
+              "RelativeToolTip": "MyORM\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwDkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:01:21.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyCustomAttirbute.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\Revice.Net\\MyMath\\MyCustomAttributes\\MyCustomAttirbute.cs",
+              "RelativeDocumentMoniker": "MyCustomAttributes\\MyCustomAttirbute.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\Revice.Net\\MyMath\\MyCustomAttributes\\MyCustomAttirbute.cs",
+              "RelativeToolTip": "MyCustomAttributes\\MyCustomAttirbute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:42:49.657Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

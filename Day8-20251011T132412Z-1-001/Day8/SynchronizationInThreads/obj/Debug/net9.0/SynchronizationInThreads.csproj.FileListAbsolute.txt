@@ -1,0 +1,14 @@
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\bin\Debug\net9.0\SynchronizationInThreads.exe
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\bin\Debug\net9.0\SynchronizationInThreads.deps.json
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\bin\Debug\net9.0\SynchronizationInThreads.runtimeconfig.json
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\bin\Debug\net9.0\SynchronizationInThreads.dll
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\bin\Debug\net9.0\SynchronizationInThreads.pdb
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\obj\Debug\net9.0\SynchronizationInThreads.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\obj\Debug\net9.0\SynchronizationInThreads.AssemblyInfoInputs.cache
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\obj\Debug\net9.0\SynchronizationInThreads.AssemblyInfo.cs
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\obj\Debug\net9.0\SynchronizationInThreads.csproj.CoreCompileInputs.cache
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\obj\Debug\net9.0\SynchronizationInThreads.dll
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\obj\Debug\net9.0\refint\SynchronizationInThreads.dll
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\obj\Debug\net9.0\SynchronizationInThreads.pdb
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\obj\Debug\net9.0\SynchronizationInThreads.genruntimeconfig.cache
+D:\Trainings\YCPOct25\Day8\SynchronizationInThreads\obj\Debug\net9.0\ref\SynchronizationInThreads.dll

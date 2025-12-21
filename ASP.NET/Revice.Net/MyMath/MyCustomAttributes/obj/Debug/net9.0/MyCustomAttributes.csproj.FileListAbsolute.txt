@@ -1,0 +1,11 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\bin\Debug\net9.0\MyCustomAttributes.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\bin\Debug\net9.0\MyCustomAttributes.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\bin\Debug\net9.0\MyCustomAttributes.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\obj\Debug\net9.0\MyCustomAttributes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\obj\Debug\net9.0\MyCustomAttributes.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\obj\Debug\net9.0\MyCustomAttributes.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\obj\Debug\net9.0\MyCustomAttributes.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\obj\Debug\net9.0\MyCustomAttributes.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\obj\Debug\net9.0\refint\MyCustomAttributes.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\obj\Debug\net9.0\MyCustomAttributes.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\MyCustomAttributes\obj\Debug\net9.0\ref\MyCustomAttributes.dll

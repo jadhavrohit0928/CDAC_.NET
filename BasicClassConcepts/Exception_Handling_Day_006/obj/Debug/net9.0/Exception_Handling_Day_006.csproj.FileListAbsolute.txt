@@ -1,0 +1,14 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\bin\Debug\net9.0\Exception_Handling_Day_006.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\bin\Debug\net9.0\Exception_Handling_Day_006.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\bin\Debug\net9.0\Exception_Handling_Day_006.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\bin\Debug\net9.0\Exception_Handling_Day_006.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\bin\Debug\net9.0\Exception_Handling_Day_006.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\obj\Debug\net9.0\Exception_Handling_Day_006.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\obj\Debug\net9.0\Exception_Handling_Day_006.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\obj\Debug\net9.0\Exception_Handling_Day_006.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\obj\Debug\net9.0\Exception_Handling_Day_006.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\obj\Debug\net9.0\Exception_Handling_Day_006.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\obj\Debug\net9.0\refint\Exception_Handling_Day_006.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\obj\Debug\net9.0\Exception_Handling_Day_006.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\obj\Debug\net9.0\Exception_Handling_Day_006.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Exception_Handling_Day_006\obj\Debug\net9.0\ref\Exception_Handling_Day_006.dll

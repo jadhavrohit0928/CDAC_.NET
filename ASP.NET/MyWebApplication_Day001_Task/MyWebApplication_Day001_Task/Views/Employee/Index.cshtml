@@ -1,0 +1,53 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model MyWebApplication_Day001_Task.Models.Employee;
+<h1>Create Employee Details here</h1>
+
+
+
+@using (Html.BeginForm("Display", "Employee", FormMethod.Post))
+{
+    <div>
+        @Html.LabelFor(m => m.EmpId)
+        @Html.TextBoxFor(m => m.EmpId)
+        @Html.ValidationMessageFor(m => m.EmpId)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.Name)
+        @Html.TextBoxFor(m => m.Name)
+        @Html.ValidationMessageFor(m => m.Name)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.Gender)
+        @Html.TextBoxFor(m => m.Gender)
+        @Html.ValidationMessageFor(m => m.Gender)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.DeptId)
+        @Html.TextBoxFor(m => m.DeptId)
+        @Html.ValidationMessageFor(m => m.DeptId)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.Age)
+        @Html.TextBoxFor(m => m.Age)
+        @Html.ValidationMessageFor(m => m.Age)
+    </div>
+   <div>
+        @Html.LabelFor(m => m.Salary)
+        @Html.TextBoxFor(m => m.Salary)
+        @Html.ValidationMessageFor(m => m.Salary)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.EmpEmailId)
+        @Html.TextBoxFor(m => m.EmpEmailId)
+        @Html.ValidationMessageFor(m => m.EmpEmailId)
+    </div>
+    <button type="submit">Submit</button>
+}
+@section Scripts
+{
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

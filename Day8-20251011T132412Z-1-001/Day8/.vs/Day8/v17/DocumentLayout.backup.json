@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Trainings\\YCPOct25\\Day8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5938F2D-9AC3-4DBB-B854-9E50B53B6C56}|SyncUsingLockClass\\SyncUsingLockClass.csproj|d:\\trainings\\ycpoct25\\day8\\syncusinglockclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5938F2D-9AC3-4DBB-B854-9E50B53B6C56}|SyncUsingLockClass\\SyncUsingLockClass.csproj|solutionrelative:syncusinglockclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6816977-5689-427E-BA0A-327F478F26D5}|SynchronizationInThreads\\SynchronizationInThreads.csproj|d:\\trainings\\ycpoct25\\day8\\synchronizationinthreads\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6816977-5689-427E-BA0A-327F478F26D5}|SynchronizationInThreads\\SynchronizationInThreads.csproj|solutionrelative:synchronizationinthreads\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A2AC4D0-26D5-438C-9262-A6644C5D5A35}|ThreadingExamples3\\ThreadingExamples3.csproj|d:\\trainings\\ycpoct25\\day8\\threadingexamples3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A2AC4D0-26D5-438C-9262-A6644C5D5A35}|ThreadingExamples3\\ThreadingExamples3.csproj|solutionrelative:threadingexamples3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD7085D-E8E9-4A02-A185-F59B4505F74A}|ThreadingExamples1\\ThreadingExamples1.csproj|d:\\trainings\\ycpoct25\\day8\\threadingexamples1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BD7085D-E8E9-4A02-A185-F59B4505F74A}|ThreadingExamples1\\ThreadingExamples1.csproj|solutionrelative:threadingexamples1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEBDA7E2-9A6C-4D8B-B1DA-FBC8B2B11870}|ThreadingExamples2\\ThreadingExamples2.csproj|d:\\trainings\\ycpoct25\\day8\\threadingexamples2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEBDA7E2-9A6C-4D8B-B1DA-FBC8B2B11870}|ThreadingExamples2\\ThreadingExamples2.csproj|solutionrelative:threadingexamples2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561C98FB-6E2B-498F-9CAD-8D49D81228B1}|LinqExample3\\LinqExample3.csproj|d:\\trainings\\ycpoct25\\day8\\linqexample3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{561C98FB-6E2B-498F-9CAD-8D49D81228B1}|LinqExample3\\LinqExample3.csproj|solutionrelative:linqexample3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Trainings\\YCPOct25\\Day8\\SyncUsingLockClass\\Program.cs",
+              "RelativeDocumentMoniker": "SyncUsingLockClass\\Program.cs",
+              "ToolTip": "D:\\Trainings\\YCPOct25\\Day8\\SyncUsingLockClass\\Program.cs*",
+              "RelativeToolTip": "SyncUsingLockClass\\Program.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA0wA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T09:17:47.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Trainings\\YCPOct25\\Day8\\SynchronizationInThreads\\Program.cs",
+              "RelativeDocumentMoniker": "SynchronizationInThreads\\Program.cs",
+              "ToolTip": "D:\\Trainings\\YCPOct25\\Day8\\SynchronizationInThreads\\Program.cs",
+              "RelativeToolTip": "SynchronizationInThreads\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T08:56:30.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Trainings\\YCPOct25\\Day8\\ThreadingExamples3\\Program.cs",
+              "RelativeDocumentMoniker": "ThreadingExamples3\\Program.cs",
+              "ToolTip": "D:\\Trainings\\YCPOct25\\Day8\\ThreadingExamples3\\Program.cs",
+              "RelativeToolTip": "ThreadingExamples3\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIBBwAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T07:15:08.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Trainings\\YCPOct25\\Day8\\ThreadingExamples2\\Program.cs",
+              "RelativeDocumentMoniker": "ThreadingExamples2\\Program.cs",
+              "ToolTip": "D:\\Trainings\\YCPOct25\\Day8\\ThreadingExamples2\\Program.cs",
+              "RelativeToolTip": "ThreadingExamples2\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwAYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T06:38:09.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Trainings\\YCPOct25\\Day8\\ThreadingExamples1\\Program.cs",
+              "RelativeDocumentMoniker": "ThreadingExamples1\\Program.cs",
+              "ToolTip": "D:\\Trainings\\YCPOct25\\Day8\\ThreadingExamples1\\Program.cs",
+              "RelativeToolTip": "ThreadingExamples1\\Program.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAA3wIYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T03:59:34.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Trainings\\YCPOct25\\Day8\\LinqExample3\\Program.cs",
+              "RelativeDocumentMoniker": "LinqExample3\\Program.cs",
+              "ToolTip": "D:\\Trainings\\YCPOct25\\Day8\\LinqExample3\\Program.cs",
+              "RelativeToolTip": "LinqExample3\\Program.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T02:29:01.096Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

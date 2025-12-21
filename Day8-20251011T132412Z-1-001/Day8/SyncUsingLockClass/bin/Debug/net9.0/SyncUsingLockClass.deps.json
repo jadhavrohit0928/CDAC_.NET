@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SyncUsingLockClass/1.0.0": {
+        "runtime": {
+          "SyncUsingLockClass.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SyncUsingLockClass/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

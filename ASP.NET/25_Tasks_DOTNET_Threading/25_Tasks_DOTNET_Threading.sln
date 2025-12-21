@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "25_Tasks_DOTNET_Threading", "25_Tasks_DOTNET_Threading\25_Tasks_DOTNET_Threading.csproj", "{A9198180-596F-4B7C-A34D-196DDBF6401B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A9198180-596F-4B7C-A34D-196DDBF6401B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9198180-596F-4B7C-A34D-196DDBF6401B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9198180-596F-4B7C-A34D-196DDBF6401B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9198180-596F-4B7C-A34D-196DDBF6401B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4B6D79C4-D5FE-4DD5-AED2-834B02B41169}
+	EndGlobalSection
+EndGlobal

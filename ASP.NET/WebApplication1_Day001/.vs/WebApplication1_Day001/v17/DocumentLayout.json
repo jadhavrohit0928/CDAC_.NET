@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\webapplication1_day001\\webapplication1_day001\\models\\productdetailsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|solutionrelative:webapplication1_day001\\models\\productdetailsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\webapplication1_day001\\webapplication1_day001\\models\\greetingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|solutionrelative:webapplication1_day001\\models\\greetingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\webapplication1_day001\\webapplication1_day001\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|solutionrelative:webapplication1_day001\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\webapplication1_day001\\webapplication1_day001\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|solutionrelative:webapplication1_day001\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\webapplication1_day001\\webapplication1_day001\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|solutionrelative:webapplication1_day001\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\webapplication1_day001\\webapplication1_day001\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|solutionrelative:webapplication1_day001\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\webapplication1_day001\\webapplication1_day001\\views\\students\\students.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|solutionrelative:webapplication1_day001\\views\\students\\students.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\webapplication1_day001\\webapplication1_day001\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|solutionrelative:webapplication1_day001\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|c:\\users\\rohit\\desktop\\c prac dac\\.net\\asp.net\\webapplication1_day001\\webapplication1_day001\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9D879A0A-A9F6-4189-AA0C-12E258A60E95}|WebApplication1_Day001\\WebApplication1_Day001.csproj|solutionrelative:webapplication1_day001\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductDetailsModel.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Models\\ProductDetailsModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1_Day001\\Models\\ProductDetailsModel.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Models\\ProductDetailsModel.cs",
+              "RelativeToolTip": "WebApplication1_Day001\\Models\\ProductDetailsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T09:02:56.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication1_Day001\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication1_Day001\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA3wCkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T08:38:39.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "WebApplication1_Day001\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "WebApplication1_Day001\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-16T07:30:42.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "WebApplication1_Day001\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "WebApplication1_Day001\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-16T07:29:38.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GreetingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Models\\GreetingViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1_Day001\\Models\\GreetingViewModel.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Models\\GreetingViewModel.cs",
+              "RelativeToolTip": "WebApplication1_Day001\\Models\\GreetingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:19:19.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Views\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1_Day001\\Views\\Students\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Views\\Students\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1_Day001\\Views\\Students\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T06:44:28.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Students.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Views\\Students\\Students.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1_Day001\\Views\\Students\\Students.cshtml",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Views\\Students\\Students.cshtml",
+              "RelativeToolTip": "WebApplication1_Day001\\Views\\Students\\Students.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T06:41:56.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1_Day001\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "WebApplication1_Day001\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T06:41:32.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1_Day001\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Rohit\\Desktop\\C Prac dac\\.NET\\ASP.NET\\WebApplication1_Day001\\WebApplication1_Day001\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplication1_Day001\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T06:29:43.017Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

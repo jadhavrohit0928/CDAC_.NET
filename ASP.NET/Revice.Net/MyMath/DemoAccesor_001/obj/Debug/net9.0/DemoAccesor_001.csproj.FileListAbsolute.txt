@@ -1,0 +1,14 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\bin\Debug\net9.0\DemoAccesor_001.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\bin\Debug\net9.0\DemoAccesor_001.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\bin\Debug\net9.0\DemoAccesor_001.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\bin\Debug\net9.0\DemoAccesor_001.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\bin\Debug\net9.0\DemoAccesor_001.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\obj\Debug\net9.0\DemoAccesor_001.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\obj\Debug\net9.0\DemoAccesor_001.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\obj\Debug\net9.0\DemoAccesor_001.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\obj\Debug\net9.0\DemoAccesor_001.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\obj\Debug\net9.0\DemoAccesor_001.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\obj\Debug\net9.0\refint\DemoAccesor_001.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\obj\Debug\net9.0\DemoAccesor_001.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\obj\Debug\net9.0\DemoAccesor_001.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\DemoAccesor_001\obj\Debug\net9.0\ref\DemoAccesor_001.dll

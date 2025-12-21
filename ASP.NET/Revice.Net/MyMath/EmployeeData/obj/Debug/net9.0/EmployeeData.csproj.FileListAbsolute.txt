@@ -1,0 +1,15 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\obj\Debug\net9.0\EmployeeData.csproj.AssemblyReference.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\obj\Debug\net9.0\EmployeeData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\obj\Debug\net9.0\EmployeeData.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\obj\Debug\net9.0\EmployeeData.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\obj\Debug\net9.0\EmployeeData.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\bin\Debug\net9.0\EmployeeData.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\bin\Debug\net9.0\EmployeeData.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\bin\Debug\net9.0\EmployeeData.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\bin\Debug\net9.0\MyCustomAttributes.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\bin\Debug\net9.0\MyCustomAttributes.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\obj\Debug\net9.0\Employee.DB0A2B80.Up2Date
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\obj\Debug\net9.0\EmployeeData.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\obj\Debug\net9.0\refint\EmployeeData.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\obj\Debug\net9.0\EmployeeData.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\Revice.Net\MyMath\EmployeeData\obj\Debug\net9.0\ref\EmployeeData.dll

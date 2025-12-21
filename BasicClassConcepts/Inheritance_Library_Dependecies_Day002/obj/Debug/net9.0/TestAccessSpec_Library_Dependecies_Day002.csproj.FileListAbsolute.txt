@@ -1,0 +1,4 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Inheritance_Library_Dependecies_Day002\obj\Debug\net9.0\TestAccessSpec_Library_Dependecies_Day002.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Inheritance_Library_Dependecies_Day002\obj\Debug\net9.0\TestAccessSpec_Library_Dependecies_Day002.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Inheritance_Library_Dependecies_Day002\obj\Debug\net9.0\TestAccessSpec_Library_Dependecies_Day002.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Inheritance_Library_Dependecies_Day002\obj\Debug\net9.0\TestAccessSpec_Library_Dependecies_Day002.csproj.CoreCompileInputs.cache

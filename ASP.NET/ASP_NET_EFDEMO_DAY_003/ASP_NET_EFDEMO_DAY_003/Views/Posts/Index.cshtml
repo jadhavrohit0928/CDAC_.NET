@@ -1,0 +1,28 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model IEnumerable<ASP_NET_EFDEMO_DAY_003.Models.Post>
+
+<h2>Posts List</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Post Title</th>
+            <th>Content</th>
+            <th>Blog URL</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var post in Model)
+        {
+            <tr>
+                <td>@post.PostTitle</td>
+                <td>@post.Content</td>
+                <td>@post.Blog?.Url</td>
+            </tr>
+        }
+    </tbody>
+</table>

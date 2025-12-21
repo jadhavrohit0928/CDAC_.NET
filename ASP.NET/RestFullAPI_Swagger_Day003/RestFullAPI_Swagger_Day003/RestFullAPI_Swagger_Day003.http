@@ -1,0 +1,6 @@
+@RestFullAPI_Swagger_Day003_HostAddress = http://localhost:5169
+
+GET {{RestFullAPI_Swagger_Day003_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

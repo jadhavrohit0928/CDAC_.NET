@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Trainings\\YCPOct25\\Day5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACBE58FE-1582-4803-ACB1-54B5B481547A}|CollectionsExample\\CollectionsExample.csproj|d:\\trainings\\ycpoct25\\day5\\collectionsexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACBE58FE-1582-4803-ACB1-54B5B481547A}|CollectionsExample\\CollectionsExample.csproj|solutionrelative:collectionsexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEBD22B6-2DFF-4F9F-820C-A99B604733AC}|ArraySortingExample\\ArraySortingExample.csproj|d:\\trainings\\ycpoct25\\day5\\arraysortingexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEBD22B6-2DFF-4F9F-820C-A99B604733AC}|ArraySortingExample\\ArraySortingExample.csproj|solutionrelative:arraysortingexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125AC94D-2B12-48D6-A343-01ED394329EA}|IndicesAndRanges\\IndicesAndRanges.csproj|d:\\trainings\\ycpoct25\\day5\\indicesandranges\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125AC94D-2B12-48D6-A343-01ED394329EA}|IndicesAndRanges\\IndicesAndRanges.csproj|solutionrelative:indicesandranges\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E597E8-813B-4314-AC51-7B454CAC8F92}|ParamsExample\\ParamsExample.csproj|d:\\trainings\\ycpoct25\\day5\\paramsexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E597E8-813B-4314-AC51-7B454CAC8F92}|ParamsExample\\ParamsExample.csproj|solutionrelative:paramsexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Trainings\\YCPOct25\\Day5\\CollectionsExample\\Program.cs",
+              "RelativeDocumentMoniker": "CollectionsExample\\Program.cs",
+              "ToolTip": "D:\\Trainings\\YCPOct25\\Day5\\CollectionsExample\\Program.cs",
+              "RelativeToolTip": "CollectionsExample\\Program.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAIwMAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:43:55.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Trainings\\YCPOct25\\Day5\\ArraySortingExample\\Program.cs",
+              "RelativeDocumentMoniker": "ArraySortingExample\\Program.cs",
+              "ToolTip": "D:\\Trainings\\YCPOct25\\Day5\\ArraySortingExample\\Program.cs",
+              "RelativeToolTip": "ArraySortingExample\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAA8wE8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:59:43.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Trainings\\YCPOct25\\Day5\\IndicesAndRanges\\Program.cs",
+              "RelativeDocumentMoniker": "IndicesAndRanges\\Program.cs",
+              "ToolTip": "D:\\Trainings\\YCPOct25\\Day5\\IndicesAndRanges\\Program.cs",
+              "RelativeToolTip": "IndicesAndRanges\\Program.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAABIwE4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:51:44.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Trainings\\YCPOct25\\Day5\\ParamsExample\\Program.cs",
+              "RelativeDocumentMoniker": "ParamsExample\\Program.cs",
+              "ToolTip": "D:\\Trainings\\YCPOct25\\Day5\\ParamsExample\\Program.cs",
+              "RelativeToolTip": "ParamsExample\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIBBwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:45:14.444Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

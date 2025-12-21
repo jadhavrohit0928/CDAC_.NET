@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "EmployeeNetSalary_D001/1.0.0": {
+        "runtime": {
+          "EmployeeNetSalary_D001.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EmployeeNetSalary_D001/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

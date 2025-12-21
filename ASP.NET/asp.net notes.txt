@@ -1,0 +1,114 @@
+@ ActiveX Data Objects (ADO) - data sources, such as databases and XML files. It is the successor to the earlier
+
+
+1. write code in appsetting.json
+
+
+
+-- server name and database name have should be same 
+
+
+convensional routing 
+attribute routing
+=========================================================================================================================================
+
+day_003
+
+.net web API
+- it is open source and highperformance framework
+- using in from 6.0 till the latest version
+- in this we dont have view part
+=>
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=LAPTOP-JF5MUPH8\\SQLEXPRESS;Database=DemoProjectForReact_Day004;Trusted_Connection=True;TrustServerCertificate=True"
+  }
+}
+
+=======================================================================================================================================
+Day_004
+this will be auto generated in this
+"ConnectionStrings": {
+  "RestFullAPI_Swagger_Day003Context": "Server=(localdb)\\mssqllocaldb;Database=RestFullAPI_Swagger_Day003Context-8e49c944-f728-4084-9e82-dc23d1d6991e;Trusted_Connection=True;MultipleActiveResultSets=true;TrustServerCertificate=True"
+}
+
+1. Bundaling
+
+- create new pj - 8.0 version
+- right click on project 
+- add > select identity > add > select identities to add 
+- create database > add Server in appSetting > using cmd update database
+- go to tools > select nugets > console > 1st cmd : add-migration m1 && 2nd cmd : update-database > check database
+- go to layout.html write after all </li> tag <Partial name = "_LoginPartial"/>
+- go to program.cd > add > before app.Run() --- app.MapRazorPages();
+- go to homecontroller.cs > add [Authorized] befor index function
+- then run the project
+
+2. Mundaling
+
+
+
+# React in ASP.NET
+ => How To create new project
+{
+C:\Users\Rohit\Desktop\React_Day_004_19-10-25>npm create vite@latest
+Need to install the following packages:
+create-vite@8.0.2
+Ok to proceed? (y) y
+
+
+> npx
+> create-vite
+
+|
+o  Project name:
+|  vite-project
+|
+o  Select a framework:
+|  React
+|
+o  Select a variant:
+|  JavaScript
+|
+o  Use rolldown-vite (Experimental)?:
+|  Yes
+|
+o  Install with npm and start now?
+|  Yes
+|
+o  Scaffolding project in C:\Users\Rohit\Desktop\React_Day_004_19-10-25\vite-project...
+|
+o  Installing dependencies with npm...
+
+added 187 packages, and audited 188 packages in 1m
+
+45 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+|
+o  Starting dev server...
+
+> vite-project@0.0.0 dev
+> vite
+
+
+  ROLLDOWN-VITE v7.1.14  ready in 500 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+
+Terminate batch job (Y/N)? y
+
+C:\Users\Rohit\Desktop\React_Day_004_19-10-25>code .
+}

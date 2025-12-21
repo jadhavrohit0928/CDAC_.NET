@@ -1,0 +1,15 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\bin\Debug\net9.0\FieldAndProperties.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\bin\Debug\net9.0\FieldAndProperties.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\bin\Debug\net9.0\FieldAndProperties.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\bin\Debug\net9.0\FieldAndProperties.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\bin\Debug\net9.0\FieldAndProperties.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\obj\Debug\net9.0\FieldAndProperties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\obj\Debug\net9.0\FieldAndProperties.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\obj\Debug\net9.0\FieldAndProperties.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\obj\Debug\net9.0\FieldAndProperties.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\obj\Debug\net9.0\FieldAndProperties.sourcelink.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\obj\Debug\net9.0\FieldAndProperties.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\obj\Debug\net9.0\refint\FieldAndProperties.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\obj\Debug\net9.0\FieldAndProperties.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\obj\Debug\net9.0\FieldAndProperties.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\FieldAndProperties\obj\Debug\net9.0\ref\FieldAndProperties.dll

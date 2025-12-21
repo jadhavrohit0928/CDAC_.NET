@@ -1,0 +1,14 @@
+﻿@model WebApplication1_Day004.Models.Emp;
+<h3>Edit New Demo Record</h3>
+<form action="/Home/Edit" method="post">
+    <input type="hidden" name="no" value="@Model.no" />
+    <br />
+    <input type="text" name="name" value="@Model.name" />
+    <br />
+    <input type="text" name="address" value="@Model.address" />
+    <br />
+    <input type="submit" value="Update Record" />
+    <br />
+</form>
+
+

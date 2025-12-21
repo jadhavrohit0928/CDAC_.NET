@@ -1,0 +1,14 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\bin\Debug\net9.0\LINQ_Application_of_Deligates_Day007.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\bin\Debug\net9.0\LINQ_Application_of_Deligates_Day007.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\bin\Debug\net9.0\LINQ_Application_of_Deligates_Day007.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\bin\Debug\net9.0\LINQ_Application_of_Deligates_Day007.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\bin\Debug\net9.0\LINQ_Application_of_Deligates_Day007.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\obj\Debug\net9.0\LINQ_Application_of_Deligates_Day007.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\obj\Debug\net9.0\LINQ_Application_of_Deligates_Day007.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\obj\Debug\net9.0\LINQ_Application_of_Deligates_Day007.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\obj\Debug\net9.0\LINQ_Application_of_Deligates_Day007.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\obj\Debug\net9.0\LINQ_Application_of_Deligates_Day007.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\obj\Debug\net9.0\refint\LINQ_Application_of_Deligates_Day007.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\obj\Debug\net9.0\LINQ_Application_of_Deligates_Day007.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\obj\Debug\net9.0\LINQ_Application_of_Deligates_Day007.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\LINQ_Application_of_Deligates_Day007\obj\Debug\net9.0\ref\LINQ_Application_of_Deligates_Day007.dll

@@ -1,0 +1,96 @@
+1. CDAC has certain number of batches. each batch has certain number of students
+         accept number of batches. for each batch accept number of students.
+         create an array to store mark for each student (1 student has only 1 subject mark)
+        accept the marks.
+        display the marks.
+
+
+
+2. Create an array of Employee class objects
+        Accept details for all Employees
+        Display the Employee with highest Salary
+        Accept EmpNo to be searched. Display all details for that employee.
+
+# Arrays in day005
+- Params  allows you to pass as no of as parameters
+- multiple arguments are passed by here
+- it has to be last para in that function
+
+static in Add(int a, params int[] arr)// first goes in a and remaining elements goes in array
+static in Add( params int[] arr, int a,) // when we revese it give compilation error
+
+
+
+var index = new Index(1,true) // looking starting from the end of the array
+counting from 1 it start from end 
+
+
+short hand notation
+return var [^0];
+return var [^3];// Lasst three elemets
+
+return arr[..] // gives all array element
+return arr[3..] // starting elemets
+return arr[..3] // endting elements
+return arr;
+
+compare to example
+
+string.compare (+1,-1,0)
+for sorting we use IComparable<>allows you to only sort with one element
+
+IComparer allows you to dort with multiple options
+if ()
+
+Array.sort<ClassName>(arr)
+
+aRRAY.SORT(arr, new Employee1()) => IComparer Sort
+
+arrays and collectctions are bot flexible
+collections are dynamic in nature
+
+
+# Non generic collection
+using System.Collections; // implementation necessary
+
+- ICollection interface  
+              
+ 1. Base collection of all interface                                      
+2. IEnumberable can be iterate anything by loop using foreach loop
+----------------GetEnumerators()--------------------------
+-IDictionary
+(Keys - Unique
+values - duplicates0
+Stack(classes)
+Queue(classes)
+
+- IList
+1 Array list (classes)
+
+Object as a Parameter .Add() - no different data needs to be take                 
+for (obj item in ObjectParameter) => object use here bcs it is collection of different data typess
+# Generic Collection
+
+- Allowing to collection of particular type of data
+
+AddRange => it gives entire array combining with all items
+Add => it gives items one by one in array list
+insert(i, "insertesd") => uses index what item wants to insert of the particular index
+
+Remove(i) = object
+RemoveAt(i) => uses index what item wants to remove of the particular index.
+
+ClearArray => clearArray does initialize value to there default value
+clearCollection => clearCollection does delete or remove value
+
+
+# ReadUp on Cloning, types of clonning, and GC 
+
+# ToArray
+# CopyTo
+# ArrayList.Count
+
+
+* GetRange - index where to start from and 2nd is to count
+* RemoveRange(index, count)
+* SetRange(start, replace) => some Elements drom array list and some other elements fro array list/ overwrites array elements from another arraylist to this array

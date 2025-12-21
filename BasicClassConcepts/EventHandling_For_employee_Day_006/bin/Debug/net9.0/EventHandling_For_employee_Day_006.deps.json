@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "EventHandling_For_employee_Day_006/1.0.0": {
+        "runtime": {
+          "EventHandling_For_employee_Day_006.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EventHandling_For_employee_Day_006/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

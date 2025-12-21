@@ -1,0 +1,79 @@
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\appsettings.Development.json
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\appsettings.json
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\MyADO.staticwebassets.runtime.json
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\MyADO.exe
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\MyADO.deps.json
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\MyADO.runtimeconfig.json
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\MyADO.dll
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\MyADO.pdb
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.csproj.AssemblyReference.cache
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.AssemblyInfoInputs.cache
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.AssemblyInfo.cs
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.csproj.CoreCompileInputs.cache
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.MvcApplicationPartsAssemblyInfo.cache
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.RazorAssemblyInfo.cache
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.RazorAssemblyInfo.cs
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\staticwebassets.build.json
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\staticwebassets.development.json
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\staticwebassets\msbuild.MyADO.Microsoft.AspNetCore.StaticWebAssets.props
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\staticwebassets\msbuild.build.MyADO.props
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.MyADO.props
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.MyADO.props
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\staticwebassets.pack.json
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\scopedcss\bundle\MyADO.styles.css
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\scopedcss\projectbundle\MyADO.bundle.scp.css
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.csproj.Up2Date
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.dll
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\refint\MyADO.dll
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.pdb
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\MyADO.genruntimeconfig.cache
+D:\CDAC-ACTS\Demo_17_10_25\MyADO\MyADO\obj\Debug\net6.0\ref\MyADO.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\appsettings.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\MyADO.staticwebassets.runtime.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\MyADO.staticwebassets.endpoints.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\MyADO.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\MyADO.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\MyADO.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\MyADO.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\MyADO.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\System.Data.SqlClient.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.csproj.AssemblyReference.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\rpswa.dswa.cache.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.RazorAssemblyInfo.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.RazorAssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\rjimswa.dswa.cache.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\scopedcss\bundle\MyADO.styles.css
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\scopedcss\projectbundle\MyADO.bundle.scp.css
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\staticwebassets.build.json.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.csproj.Up2Date
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\refint\MyADO.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\MyADO.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\ASP.NET\MyADO\MyADO\MyADO\obj\Debug\net6.0\ref\MyADO.dll

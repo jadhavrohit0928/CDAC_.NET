@@ -1,0 +1,14 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\bin\Debug\net9.0\qwertyuiop.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\bin\Debug\net9.0\qwertyuiop.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\bin\Debug\net9.0\qwertyuiop.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\bin\Debug\net9.0\qwertyuiop.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\bin\Debug\net9.0\qwertyuiop.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\obj\Debug\net9.0\qwertyuiop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\obj\Debug\net9.0\qwertyuiop.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\obj\Debug\net9.0\qwertyuiop.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\obj\Debug\net9.0\qwertyuiop.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\obj\Debug\net9.0\qwertyuiop.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\obj\Debug\net9.0\refint\qwertyuiop.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\obj\Debug\net9.0\qwertyuiop.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\obj\Debug\net9.0\qwertyuiop.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\qwertyuiop\obj\Debug\net9.0\ref\qwertyuiop.dll

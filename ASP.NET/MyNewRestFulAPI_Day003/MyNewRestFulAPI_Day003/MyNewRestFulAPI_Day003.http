@@ -1,0 +1,6 @@
+@MyNewRestFulAPI_Day003_HostAddress = http://localhost:5119
+
+GET {{MyNewRestFulAPI_Day003_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

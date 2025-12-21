@@ -1,0 +1,14 @@
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\bin\Debug\net9.0\SyncUsingLockClass.exe
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\bin\Debug\net9.0\SyncUsingLockClass.deps.json
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\bin\Debug\net9.0\SyncUsingLockClass.runtimeconfig.json
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\bin\Debug\net9.0\SyncUsingLockClass.dll
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\bin\Debug\net9.0\SyncUsingLockClass.pdb
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\obj\Debug\net9.0\SyncUsingLockClass.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\obj\Debug\net9.0\SyncUsingLockClass.AssemblyInfoInputs.cache
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\obj\Debug\net9.0\SyncUsingLockClass.AssemblyInfo.cs
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\obj\Debug\net9.0\SyncUsingLockClass.csproj.CoreCompileInputs.cache
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\obj\Debug\net9.0\SyncUsingLockClass.dll
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\obj\Debug\net9.0\refint\SyncUsingLockClass.dll
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\obj\Debug\net9.0\SyncUsingLockClass.pdb
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\obj\Debug\net9.0\SyncUsingLockClass.genruntimeconfig.cache
+D:\Trainings\YCPOct25\Day8\SyncUsingLockClass\obj\Debug\net9.0\ref\SyncUsingLockClass.dll

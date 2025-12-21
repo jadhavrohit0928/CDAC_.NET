@@ -1,0 +1,15 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\bin\Debug\net9.0\EmployeeNetSalary_D001.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\bin\Debug\net9.0\EmployeeNetSalary_D001.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\bin\Debug\net9.0\EmployeeNetSalary_D001.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\bin\Debug\net9.0\EmployeeNetSalary_D001.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\bin\Debug\net9.0\EmployeeNetSalary_D001.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\obj\Debug\net9.0\EmployeeNetSalary_D001.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\obj\Debug\net9.0\EmployeeNetSalary_D001.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\obj\Debug\net9.0\EmployeeNetSalary_D001.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\obj\Debug\net9.0\EmployeeNetSalary_D001.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\obj\Debug\net9.0\EmployeeNetSalary_D001.sourcelink.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\obj\Debug\net9.0\EmployeeNetSalary_D001.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\obj\Debug\net9.0\refint\EmployeeNetSalary_D001.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\obj\Debug\net9.0\EmployeeNetSalary_D001.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\obj\Debug\net9.0\EmployeeNetSalary_D001.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\EmployeeNetSalary_D001\obj\Debug\net9.0\ref\EmployeeNetSalary_D001.dll

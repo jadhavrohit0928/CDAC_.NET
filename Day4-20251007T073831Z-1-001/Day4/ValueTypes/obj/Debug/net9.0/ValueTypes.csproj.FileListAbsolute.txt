@@ -1,0 +1,14 @@
+D:\Trainings\YCPOct25\Day4\ValueTypes\bin\Debug\net9.0\ValueTypes.exe
+D:\Trainings\YCPOct25\Day4\ValueTypes\bin\Debug\net9.0\ValueTypes.deps.json
+D:\Trainings\YCPOct25\Day4\ValueTypes\bin\Debug\net9.0\ValueTypes.runtimeconfig.json
+D:\Trainings\YCPOct25\Day4\ValueTypes\bin\Debug\net9.0\ValueTypes.dll
+D:\Trainings\YCPOct25\Day4\ValueTypes\bin\Debug\net9.0\ValueTypes.pdb
+D:\Trainings\YCPOct25\Day4\ValueTypes\obj\Debug\net9.0\ValueTypes.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\YCPOct25\Day4\ValueTypes\obj\Debug\net9.0\ValueTypes.AssemblyInfoInputs.cache
+D:\Trainings\YCPOct25\Day4\ValueTypes\obj\Debug\net9.0\ValueTypes.AssemblyInfo.cs
+D:\Trainings\YCPOct25\Day4\ValueTypes\obj\Debug\net9.0\ValueTypes.csproj.CoreCompileInputs.cache
+D:\Trainings\YCPOct25\Day4\ValueTypes\obj\Debug\net9.0\ValueTypes.dll
+D:\Trainings\YCPOct25\Day4\ValueTypes\obj\Debug\net9.0\refint\ValueTypes.dll
+D:\Trainings\YCPOct25\Day4\ValueTypes\obj\Debug\net9.0\ValueTypes.pdb
+D:\Trainings\YCPOct25\Day4\ValueTypes\obj\Debug\net9.0\ValueTypes.genruntimeconfig.cache
+D:\Trainings\YCPOct25\Day4\ValueTypes\obj\Debug\net9.0\ref\ValueTypes.dll

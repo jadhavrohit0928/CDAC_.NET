@@ -1,0 +1,14 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\bin\Debug\net9.0\StaticMember_Day002.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\bin\Debug\net9.0\StaticMember_Day002.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\bin\Debug\net9.0\StaticMember_Day002.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\bin\Debug\net9.0\StaticMember_Day002.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\bin\Debug\net9.0\StaticMember_Day002.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\obj\Debug\net9.0\StaticMember_Day002.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\obj\Debug\net9.0\StaticMember_Day002.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\obj\Debug\net9.0\StaticMember_Day002.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\obj\Debug\net9.0\StaticMember_Day002.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\obj\Debug\net9.0\StaticMember_Day002.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\obj\Debug\net9.0\refint\StaticMember_Day002.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\obj\Debug\net9.0\StaticMember_Day002.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\obj\Debug\net9.0\StaticMember_Day002.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\StaticMember_Day002\obj\Debug\net9.0\ref\StaticMember_Day002.dll

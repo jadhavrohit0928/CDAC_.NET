@@ -1,0 +1,14 @@
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\bin\Debug\net9.0\Synchronization_in_thread_Day.exe
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\bin\Debug\net9.0\Synchronization_in_thread_Day.deps.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\bin\Debug\net9.0\Synchronization_in_thread_Day.runtimeconfig.json
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\bin\Debug\net9.0\Synchronization_in_thread_Day.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\bin\Debug\net9.0\Synchronization_in_thread_Day.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\obj\Debug\net9.0\Synchronization_in_thread_Day.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\obj\Debug\net9.0\Synchronization_in_thread_Day.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\obj\Debug\net9.0\Synchronization_in_thread_Day.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\obj\Debug\net9.0\Synchronization_in_thread_Day.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\obj\Debug\net9.0\Synchronization_in_thread_Day.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\obj\Debug\net9.0\refint\Synchronization_in_thread_Day.dll
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\obj\Debug\net9.0\Synchronization_in_thread_Day.pdb
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\obj\Debug\net9.0\Synchronization_in_thread_Day.genruntimeconfig.cache
+C:\Users\Rohit\Desktop\C Prac dac\.NET\BasicClassConcepts\Synchronization_in_thread_Day\obj\Debug\net9.0\ref\Synchronization_in_thread_Day.dll
